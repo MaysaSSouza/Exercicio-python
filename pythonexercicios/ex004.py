@@ -1,0 +1,8 @@
+a = input('Digite algo:')
+print('O valor digitado é alfabetico?', a.isalpha())
+print('O valor digitado esta em caixa alta?', a.isupper())
+print('O valor digitado é um numero?', a.isnumeric())
+print('O valor digitado é minusculo?', a.islower())
+print('O valor digitado é um decimal?', a.isdecimal())
+print('O valor é um espaço?', a.isspace())
+print('O valor esta captalizado?', a.istitle())
